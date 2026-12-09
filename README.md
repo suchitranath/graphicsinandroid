@@ -30,8 +30,8 @@ Step 7: Save and run the application.
 ```
 /*
 Program to create and design an android application that draws basic graphical primitives on the screen.
-Developed by: MANIKANDAN M
-Registeration Number : 212224040183
+Developed by: SUCHITRA NATH
+Registeration Number : 212223220112
 */
 ```
 ### activity_main.xml
